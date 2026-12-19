@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Stephanie! 👋
 
-<!--
-**Stephgul/Stephgul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm a Frontend Development student at Noroff, based in Norway, with a passion for creative design, technology and digital experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy combining visual design with problem-solving to create modern, responsive and user-friendly websites.
+
+## Technical Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- REST APIs
+- Responsive Web Design
+- UI/UX Design
+- Figma
+- Git & GitHub
+- Visual Studio Code
+
+## Featured Projects
+
+### Rainy Days – Cross Course Project
+A responsive e-commerce website for outdoor jackets.
+
+[Live Website](https://stephgul.github.io/Rainy-days/) | [Repository](https://github.com/Stephgul/Rainy-days)
+
+### Rainy Days – JavaScript 1
+An interactive e-commerce website using the Noroff API and Vanilla JavaScript.
+
+[Live Website](https://stephgul.github.io/Rainydays-js/) | [Repository](https://github.com/Stephgul/Rainydays-js)
+
+### Community Science Museum
+An educational website designed to inspire children and families to explore science.
+
+[Live Website](https://stephgul.github.io/communityscience-museum/) | [Repository](https://github.com/Stephgul/communityscience-museum)
+
+## Currently Learning
+
+- Frontend development
+- Web accessibility
+- JavaScript and API integration
+- User-centred design
+
+## Connect With Me
+
+[GitHub Profile](https://github.com/Stephgul)
+
+Thank you for visiting my profile!
